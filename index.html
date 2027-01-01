@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social - Network, Community and Event Theme</title>
+    <link rel="shortcut icon" href="Assets/favicon (1).ico" type="image/x-icon">
+    <link href="src/output.css" rel="stylesheet">
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            /* IE and Edge */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+
+        .text-shadow {
+            text-shadow: 1px 2px 3px black;
+        }
+    </style>
+</head>
+
+<body class="font-Inter bg-[#EFF2F6]">
+
+    <header class="bg-white py-7 px-5 md:px-[8%] flex h-10 sticky top-0 z-1">
+
+        <nav class=" flex flex-1 items-center justify-between">
+
+            <div class="flex items-center gap-4">
+                <div>
+                    <img src="Assets/logo.svg" alt="">
+                </div>
+
+                <div
+                    class="flex gap-4 items-center bg-[#EEF0F2] rounded-lg py-2 px-2 text-[#676A79] hover:border border-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-5.5">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                    </svg>
+
+                    <input class="outline-0 placeholder:font-medium" type="search" placeholder="Search...">
+                </div>
+            </div>
+
+            <div class="md:flex hidden gap-5 items-center">
+                <ul class="flex gap-6">
+                    <a href="" class="flex items-center gap-1 text-[#676a79] hover:text-[#0f6fec]">
+                        <li class=" text-[16px] font-semibold">Demo
+
+                            <!-- <div class=" absolute">
+                                <ul class="hover:text-[#0f6fec]">
+                                    <a href=""><li>Home Default</li></a>
+                                    <a href=""><li>Home Classic</li></a>
+                                    <a href=""><li>Home Post</li></a>
+                                    <a href=""><li>Home Video</li></a>
+                                    <a href=""><li>Home Event</li></a>
+                                    <a href=""><li>Landing Page</li></a>
+                                    <a href=""><li>App Download</li></a>
+                                </ul>
+                            </div> -->
+                        </li>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-3.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+
+                    </a>
+
+                    <a href="" class="flex items-center gap-1 text-[#676a79] hover:text-[#0f6fec]">
+                        <li class=" text-[16px] font-semibold">Pages</li>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-3.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+                    </a>
+
+                    <a href="" class="flex items-center gap-1 text-[#676a79] hover:text-[#0f6fec]">
+                        <li class=" text-[16px] font-semibold">Account</li>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-3.5">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+                    </a>
+
+                    <a href="" class="flex items-center gap-1 text-[#676a79] hover:text-[#0f6fec]">
+                        <li class=" text-[16px] font-semibold">My Network</li>
+                    </a>
+
+                </ul>
+
+                <div class="flex gap-2.5">
+                    <div class="py-3 px-3 text-[#676a79] hover:text-[#0F0F10] bg-[#EEF0F2] rounded-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-5">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
+                        </svg>
+
+                    </div>
+
+                    <div class="py-3 px-3 text-[#676a79] hover:text-[#0F0F10] bg-[#EEF0F2] rounded-lg">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                            <path fill-rule="evenodd"
+                                d="M11.828 2.25c-.916 0-1.699.663-1.85 1.567l-.091.549a.798.798 0 0 1-.517.608 7.45 7.45 0 0 0-.478.198.798.798 0 0 1-.796-.064l-.453-.324a1.875 1.875 0 0 0-2.416.2l-.243.243a1.875 1.875 0 0 0-.2 2.416l.324.453a.798.798 0 0 1 .064.796 7.448 7.448 0 0 0-.198.478.798.798 0 0 1-.608.517l-.55.092a1.875 1.875 0 0 0-1.566 1.849v.344c0 .916.663 1.699 1.567 1.85l.549.091c.281.047.508.25.608.517.06.162.127.321.198.478a.798.798 0 0 1-.064.796l-.324.453a1.875 1.875 0 0 0 .2 2.416l.243.243c.648.648 1.67.733 2.416.2l.453-.324a.798.798 0 0 1 .796-.064c.157.071.316.137.478.198.267.1.47.327.517.608l.092.55c.15.903.932 1.566 1.849 1.566h.344c.916 0 1.699-.663 1.85-1.567l.091-.549a.798.798 0 0 1 .517-.608 7.52 7.52 0 0 0 .478-.198.798.798 0 0 1 .796.064l.453.324a1.875 1.875 0 0 0 2.416-.2l.243-.243c.648-.648.733-1.67.2-2.416l-.324-.453a.798.798 0 0 1-.064-.796c.071-.157.137-.316.198-.478.1-.267.327-.47.608-.517l.55-.091a1.875 1.875 0 0 0 1.566-1.85v-.344c0-.916-.663-1.699-1.567-1.85l-.549-.091a.798.798 0 0 1-.608-.517 7.507 7.507 0 0 0-.198-.478.798.798 0 0 1 .064-.796l.324-.453a1.875 1.875 0 0 0-.2-2.416l-.243-.243a1.875 1.875 0 0 0-2.416-.2l-.453.324a.798.798 0 0 1-.796.064 7.462 7.462 0 0 0-.478-.198.798.798 0 0 1-.517-.608l-.091-.55a1.875 1.875 0 0 0-1.85-1.566h-.344ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </div>
+
+                    <div class="py-3 px-3 text-[#676a79] hover:text-[#0F0F10] bg-[#EEF0F2] rounded-lg relative">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-5">
+                            <path fill-rule="evenodd"
+                                d="M5.25 9a6.75 6.75 0 0 1 13.5 0v.75c0 2.123.8 4.057 2.118 5.52a.75.75 0 0 1-.297 1.206c-1.544.57-3.16.99-4.831 1.243a3.75 3.75 0 1 1-7.48 0 24.585 24.585 0 0 1-4.831-1.244.75.75 0 0 1-.298-1.205A8.217 8.217 0 0 0 5.25 9.75V9Zm4.502 8.9a2.25 2.25 0 1 0 4.496 0 25.057 25.057 0 0 1-4.496 0Z"
+                                clip-rule="evenodd" />
+                        </svg>
+
+                        <div class="w-[8px] h-[8px] rounded-[50%] bg-red-500 absolute top-0 left-9 "></div>
+                    </div>
+
+                    <div
+                        class="w-[45px] h-[45px] text-[#676a79] hover:text-[#0F0F10] bg-[#EEF0F2] rounded-lg overflow-hidden">
+                        <img src="Assets/07.jpg" alt="" class="object-cover">
+                    </div>
+                </div>
+
+
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="flex lg:flex-row flex-col flex-1 items-start px-3 md:px-[8%] mt-6  gap-3 md:gap-6">
+
+        <!-- Right Side Section -->
+        <section class="flex flex-1 flex-col md:gap-5 self-start">
+
+            <section class="flex-1 h-auto bg-white border border-gray-300 rounded-[7px] overflow-hidden">
+                <div class="h-[50px] overflow-hidden">
+                    <img src="Assets/01.jpg" alt="" class="w-full h-full object-cover">
+                </div>
+
+                <div class="px-[20px]">
+
+                    <div class="mx-auto relative -mt-5 w-[63px] h-[63px] bg-white rounded-lg p-1 overflow-hidden">
+                        <img src="Assets/07.jpg" alt="" class="w-full h-full object-cover ">
+                    </div>
+
+                    <div class="flex flex-col items-center mt-3">
+                        <a href="" class="text-[19px] font-bold hover:text-blue-500">Sam Lanson</a>
+                        <h5 class="text-[13px] text-[#676a79] font-medium">Web Developer at Webestica</h5>
+                        <h4 class="text-[16px] text-[#676a79] text-center mt-4">I'd love to change the world, but they
+                            won’t
+                            give me the
+                            source code.</h4>
+                    </div>
+
+                    <div class="flex justify-between text-center mt-3">
+                        <div>
+                            <p class="text-[16px] font-bold text-[#14191e]">256</p>
+                            <span class="text-[14px] text-[#676a79]">Post</span>
+                        </div>
+                        <hr class="border-0 w-[1px] h-11 bg-gray-300">
+                        <div>
+                            <p class="text-[16px] font-bold text-[#14191e]">2.5K</p>
+                            <span class="text-[14px] text-[#676a79]">Followers</span>
+                        </div>
+                        <hr class="border-0 w-[1px] h-11 bg-gray-300">
+                        <div>
+                            <p class="text-[16px] font-bold text-[#14191e]">365</p>
+                            <span class="text-[14px] text-[#676a79]">Following</span>
+                        </div>
+                    </div>
+                    <hr class="my-3.5 border-gray-300">
+
+                    <div class="hidden md:flex flex-col gap-3 mt-5">
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/home-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Feed</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/person-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Connections</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/earth-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Latest News</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/calendar-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Events</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/chat-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Groups</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/notification-outlined-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Notifications</span>
+                        </a>
+
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <img src="Assets/cog-outline-filled.svg" alt="" class="w-[18px]">
+                            <span class="font-bold">Settings</span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <hr class="mt-7 border-gray-300">
+
+                <a href=""
+                    class="flex justify-center my-2 text-[14px] font-medium text-[#0f6fec] hover:text-[#0c59bd]">View
+                    Profile
+                </a>
+            </section>
+
+            <section class=" px-4">
+
+                <div class="hidden md:flex  flex-col items-center gap-2">
+
+                    <div class="flex gap-8">
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            About
+                        </a>
+
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            Settings
+                        </a>
+
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            Suports
+                        </a>
+                    </div>
+
+                    <div class="flex gap-8">
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            Docs
+                        </a>
+
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            Help
+                        </a>
+
+                        <a href="" class="text-[14px] text-[#676a79] hover:text-blue-500">
+                            Privacy & Terms
+                        </a>
+                    </div>
+
+                    <div>
+                        <a href="" class="text-[14px] text-[#676a79]">
+                            ©2024 Webestica
+                        </a>
+                    </div>
+
+                </div>
+
+
+            </section>
+
+        </section>
+
+        <!--Content Section -->
+        <section class="flex flex-col max-w-[100%] md:max-w-[50%]">
+
+            <!-- Story Section -->
+            <section class="flex gap-2.5 ">
+
+                <section class="flex ">
+                    <div
+                        class="flex flex-col items-center justify-center min-w-[138px] min-h-[150px] bg-white border-2 border-dashed border-gray-300 rounded-[7px]">
+                        <a href="" class="flex flex-col items-center justify-center gap-2">
+                            <div
+                                class="flex justify-center items-center w-[40px] h-[40px] rounded-[50%] bg-[#eef0f2] hover:bg-[#E1E4E6] text-[#000]">
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
+                                    class="size-5">
+                                    <path
+                                        d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                                </svg>
+
+                            </div>
+                            Post a Story
+                        </a>
+                    </div>
+                </section>
+
+                <section class="flex overflow-x-scroll">
+
+                    <div class="flex gap-3">
+
+                        <div
+                            class="bg-[url('Assets/s-1.jpg')] bg-cover flex items-end justify-center w-[120px] min-h-[150px] rounded-[5px]">
+                            <span class="text-white text-[14px] font-medium mb-2 text-shadow">Judy Nguyen</span>
+                        </div>
+
+                        <div class="bg-[url('Assets/s-2.jpg')] bg-cover  w-[120px] min-h-[150px] rounded-[5px]">
+                            <div
+                                class="w-full h-full flex items-end justify-center bg-gradient-to-b via-transparent from-transparent to-black rounded-[5px]">
+                                <span class="text-white text-[14px] font-medium mb-2">Amanda Reed</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-[url('Assets/s-3.jpg')] bg-cover w-[120px] min-h-[150px] rounded-[5px]">
+                            <div
+                                class="w-full h-full  flex items-end justify-center  bg-gradient-to-b via-transparent from-transparent to-black rounded-[5px]">
+                                <span class="text-white text-[14px] font-medium mb-2">Amanda Reed</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="bg-[url('Assets/s-4.jpg')] bg-cover flex items-end justify-center w-[120px] min-h-[150px] rounded-[5px]">
+                            <span class="text-white text-[14px] font-medium mb-2">Lori Stevens</span>
+                        </div>
+
+                        <div
+                            class="bg-[url('Assets/s-5.jpg')] bg-cover flex items-end justify-center w-[120px] min-h-[150px] rounded-[5px]">
+                            <span class="text-white text-[14px] font-medium mb-2">Samuel Bishop</span>
+                        </div>
+
+                        <div
+                            class="bg-[url('Assets/s-6.jpg')] bg-cover flex items-end justify-center w-[120px] min-h-[150px] rounded-[5px]">
+                            <span class="text-white text-[14px] font-medium mb-2">Joan Wallace</span>
+                        </div>
+
+                        <div
+                            class="bg-[url('Assets/s-7.jpg')] bg-cover flex items-end justify-center w-[120px] min-h-[150px] rounded-[5px]">
+                            <span class="text-white text-[14px] font-medium mb-2">Carolyn Ortiz</span>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+            <!-- Share Your Thougts -->
+            <section class=" flex-2 h-[150px] mt-5 px-[20px] py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex gap-5">
+
+                    <div class="w-[35px] h-[35px] rounded-[50%] overflow-hidden">
+                        <img src="Assets/thought.jpg" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <input type="search" placeholder="Share Your thoughts..." class="outline-0">
+                </div>
+
+                <div class="flex justify-between mt-10">
+
+                    <div class="flex gap-2">
+                        <div class="flex ">
+                            <a href=""
+                                class="flex items-center gap-1 bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                                <span class="min-w-[15px] text-[#0cbc87]"><i class="fa-solid fa-image"></i></span>
+                                <span class="text-[15px] text-[#676a79] font-medium">Photo</span>
+                            </a>
+                        </div>
+
+                        <div class="flex ">
+                            <a href=""
+                                class="flex items-center gap-1 bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                                <span class="min-w-[15px] text-[#4f9ef8]"><i class="fa-solid fa-video"></i></span>
+                                <span class="text-[15px] text-[#676a79] font-medium">Video</span>
+                            </a>
+                        </div>
+
+                        <div class="flex ">
+                            <a href=""
+                                class="flex items-center gap-1 bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                                <span class="min-w-[15px] text-[#d6293e]"><i class="fa-solid fa-calendar"></i></span>
+                                <span class="text-[15px] text-[#676a79] font-medium">Event</span>
+                            </a>
+                        </div>
+
+                        <div class="flex ">
+                            <a href=""
+                                class="flex items-center gap-1 bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                                <span class="min-w-[15px] text-[#f7c32e]"><i class="fa-solid fa-face-smile"></i></span>
+                                <span class="text-[15px] text-[#676a79] font-medium">Feeling / Activity</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href=""
+                            class="flex items-center gap-1 bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- First Post -->
+            <section
+                class=" flex flex-col gap-5 h-auto mt-5 px-[20px] py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <div
+                            class="w-[45px] h-[45px] rounded-[50%] overflow-hidden border-4 border-white outline-2 outline-blue-500">
+                            <a href="">
+                                <img src="Assets/judy.jpg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <div class="flex items-center gap-2">
+                                <a href="" class="text-[16px] font-bold hover:text-blue-500">Lori Ferguson</a>
+                                <span class="text-[14px] text-[#676a79]"> • 2hr</span>
+                            </div>
+                            <span class="text-[14px] text-[#676a79]">Web Developer at Webestica</span>
+                        </div>
+                    </div>
+
+                    <div class="flex ">
+                        <a href=""
+                            class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div>
+                    <span class="text-[17px] text-[#676a79]">I'm thrilled to share that I've completed a graduate
+                        certificate course in project management with the president's honor
+                        roll.</span>
+                </div>
+
+                <img src="Assets/post.jpg" alt="" class="rounded-lg">
+
+                <div class="flex justify-between items-center">
+
+                    <div class="flex gap-4">
+                        <a href="" class="text-[#0F6FEC]">
+                            <i class="fa-solid fa-thumbs-up"></i>
+                            <span class="text-[14px] ">Liked (56)</span>
+                        </a>
+
+                        <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                            <i class="fa-solid fa-comment"></i>
+                            <span class="text-[14px] ">Comments (12)</span>
+                        </a>
+                    </div>
+
+                    <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-share"></i>
+                        <span class="text-[14px] ">Share (3)</span>
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-3">
+
+                    <a href="">
+                        <img src="Assets/cmt-1.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                    </a>
+
+                    <div class=" bg-[#EEF0F2] rounded-[5px] w-full border border-gray-300">
+                        <input type="text" placeholder="Add a Comment..." class="py-1.5 px-4 w-[92%] outline-0">
+
+                        <a href="" class="text-[#676a79] hover:text-blue-500">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-paper-plane"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-2.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div
+                            class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] rounded-tl-none w-full border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Frances Guerrero</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">5hr</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">Removed demands expense account in outward tedious
+                                do. Particular way
+                                thoroughly unaffected projection.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (3)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">View 5 replies</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col ml-14">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-3.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] w-full border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Lori Stevens</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">2hr</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">
+                                See resolved goodness felicity shy civility domestic had but Drawings offended yet
+                                answered Jennings perceive.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (5)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col ml-14">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-4.jpg" alt=""
+                                class="w-[38px] rounded-full bg-cover border-2 border-white outline-2 outline-blue-500">
+                        </a>
+
+                        <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Billy Vasquez</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">15min</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">
+                                Wishing calling is warrant settled was lucky.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="flex mt-3">
+                        <a href="" class="flex gap-1 ">
+                            <span class="min-w-[15px] text-[#A1A1A8]"><i class="fa-solid fa-ellipsis"></i></span>
+                            <span class="text-[15px] ">Load more replies</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-2.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div
+                            class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] rounded-tl-none w-full border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Frances Guerrero</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">4min</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">Removed demands expense account in outward tedious
+                                do. Particular way
+                                thoroughly unaffected projection.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (1)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">View 6 replies</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex mt-7">
+                        <a href="" class="flex gap-1 ">
+                            <span class="min-w-[15px] text-[#A1A1A8]"><i class="fa-solid fa-ellipsis"></i></span>
+                            <span class="text-[15px] ">Load more comments</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Bootstrap Sponsored -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center px-[20px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/b logo.svg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">Bootstrap: Front-end
+                                framework
+                            </a>
+                            <a href="">
+                                <span class="text-[15px] text-[#676a79]">Sponsored</span>
+                                <i class="bi bi-info-circle text-[15px] text-[#676a79]"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="flex px-[20px]">
+                    <span class="text-[17px] text-[#676a79]">Quickly design and customize responsive mobile-first sites
+                        with Bootstrap.</span>
+                </div>
+
+                <img src="Assets/sponsor.jpg" alt="">
+
+                <div class="flex justify-between items-center px-[20px]">
+
+                    <div class="flex">
+                        <span class="text-[17px] text-[#676a79]">Currently v5.1.3</span>
+                    </div>
+
+                    <a href=""
+                        class=" py-1.5 px-5 rounded-[3px] text-[15px] bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                        Download Now
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- 3rd Post -->
+            <section
+                class=" flex flex-col gap-5 px-[20px] h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/judy.jpg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">Judy Nguyen</a>
+
+                            <a href="">
+                                <span class="text-[14px] text-[#676a79]">Web Developer at Webestica • </span>
+                                <i class="bi bi-globe text-[14px] text-[#676a79]"></i>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="flex">
+                    <span class="text-[16px] text-[#676a79]">
+                        I'm so privileged to be involved in the <a href="" class="text-blue-500">@bootstrap</a> hiring
+                        process! Interviewing with their team was fun and I hope this
+                        can be a valuable resource for folks! <a href="" class="text-blue-500">#inclusivebusiness
+                            #internship #hiring #apply</a>
+                    </span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2">
+                    <!-- Left big image -->
+                    <div>
+                        <img src="Assets/s-2.jpg" alt="" class="w-full h-full object-cover rounded-lg">
+                    </div>
+
+                    <!-- Right side two small images -->
+                    <div class="grid grid-rows-2 gap-2">
+                        <img src="Assets/post.jpg" alt="" class="w-full h-full object-cover rounded-lg">
+
+                        <div class="flex justify-center items-center">
+                            <span class="absolute font-medium text-white">View all</span>
+                            <img src="Assets/sponsor.jpg" alt="" class="w-full h-full object-cover rounded-lg">
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="flex gap-4 justify-between items-center">
+                    <a href="">
+                        <i class="bi bi-chat-heart-fill text-red-500"></i>
+                        <span class="text-[14px] ">Louis, Billy and 126 others</span>
+                    </a>
+
+                    <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-comment"></i>
+                        <span class="text-[14px] ">Comments (12)</span>
+                    </a>
+                </div>
+
+                <div>
+                    <hr class="mb-1">
+                    <div class="flex justify-between items-center">
+
+                        <a href="" class="flex items-center gap-2 text-[#0F6FEC] bg-[#EEF0F2] py-2 px-8 rounded-lg">
+                            <i class="bi bi-heart"></i>
+                            <span class="text-[14px] ">Liked (56)</span>
+                        </a>
+
+                        <a href=""
+                            class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC] py-2 px-8 rounded-lg hover:bg-[#EEF0F2]">
+                            <i class="fa-solid fa-share"></i>
+                            <span class="text-[14px] ">Share (3)</span>
+                        </a>
+
+                        <a href=""
+                            class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC] py-2 px-8 rounded-lg hover:bg-[#EEF0F2]">
+                            <i class="bi bi-send-fill"></i>
+                            <span class="text-[14px] ">Send</span>
+                        </a>
+                    </div>
+                    <hr class="mt-1">
+                </div>
+
+                <div class="flex flex-col">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-2.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div
+                            class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] rounded-tl-none w-full border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Frances Guerrero</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">5hr</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">Removed demands expense account in outward tedious
+                                do. Particular way
+                                thoroughly unaffected projection.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (3)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">View 5 replies</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col ml-14">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-3.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] w-full border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Lori Stevens</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">2hr</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">
+                                See resolved goodness felicity shy civility domestic had but Drawings offended yet
+                                answered Jennings perceive.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (5)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex flex-col ml-14">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-4.jpg" alt=""
+                                class="w-[38px] rounded-full bg-cover border-2 border-white outline-2 outline-blue-500">
+                        </a>
+
+                        <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] border border-gray-300">
+
+                            <div class="flex justify-between items-center mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Billy Vasquez</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">15min</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">
+                                Wishing calling is warrant settled was lucky.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="flex mt-3">
+                        <a href="" class="flex gap-1 ">
+                            <span class="min-w-[15px] text-[#A1A1A8]"><i class="fa-solid fa-ellipsis"></i></span>
+                            <span class="text-[15px] ">Load more replies</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col">
+                    <div class="flex items-start gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-2.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] rounded-tl-none border border-gray-300">
+
+                            <div class="flex justify-between items-center gap-3 mb-2">
+                                <a href="" class="hover:text-blue-500">
+                                    <p class="font-semibold">Frances Guerrero</p>
+                                </a>
+                                <span class="text-[14px] text-[#676A78]">4min</span>
+                            </div>
+
+                            <span class="text-[14px] text-[#676a79]">Congratulations:)</span>
+
+                            <img src="Assets/thumb.svg" alt=""
+                                class="mt-3 bg-white py-3 px-4 rounded-[5px] border border-gray-300">
+
+                        </div>
+
+                    </div>
+
+                    <div class="px-13 mt-3">
+                        <div class="flex gap-4">
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Like (1)</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                            </a>
+
+                            <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                <span class="text-[20px]">•</span>
+                                <span class="text-[14px] hover:text-[#0F6FEC]">View 6 replies</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="flex mt-7">
+                        <a href="" class="flex gap-1 ">
+                            <span class="min-w-[15px] text-[#A1A1A8]"><i class="fa-solid fa-ellipsis"></i></span>
+                            <span class="text-[15px] ">Load more comments</span>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- Apple Education -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center px-[20px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/apple.svg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">Apple Education</a>
+
+                            <a href="">
+                                <span class="text-[15px] text-[#676a79]">9 November at 23:29</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="flex px-[20px]">
+                    <span class="text-[17px] text-[#676a79]">
+                        Find out how you can save time in the classroom this year. Earn recognition while you learn new
+                        skills on iPad and Mac.
+                        Start recognition your first Apple Teacher badge today!
+                    </span>
+                </div>
+
+                <div class="flex gap-4 px-[20px] justify-between items-center">
+                    <a href="">
+                        <i class="bi bi-chat-heart-fill text-red-500"></i>
+                        <span class="text-[14px] ">Louis, Billy and 126 others</span>
+                    </a>
+
+                    <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-comment"></i>
+                        <span class="text-[14px] ">Comments (12)</span>
+                    </a>
+                </div>
+
+                <hr>
+
+                <div class="flex justify-between items-center px-[70px]">
+
+                    <a href="" class="flex items-center gap-2 text-[#0F6FEC]">
+                        <i class="bi bi-heart"></i>
+                        <span class="text-[14px] ">Liked (56)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-share"></i>
+                        <span class="text-[14px] ">Share (3)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="bi bi-send-fill"></i>
+                        <span class="text-[14px] ">Send</span>
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Pepole may you know -->
+            <section
+                class=" flex flex-col gap-5 h-auto mt-5 py-[20px] px-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center px-[20px]">
+
+                    <div class="flex">
+                        <span class="text-[17px] font-bold">People you may know</span>
+                    </div>
+
+                    <a href=""
+                        class=" py-1.5 px-4 rounded-[3px] text-[15px] font-medium bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                        See all
+                    </a>
+                </div>
+
+                <div class="flex gap-4 overflow-x-scroll scrollbar-hide">
+
+                    <div
+                        class="flex flex-col items-center pt-[10px] px-[10px] mt-3 min-w-[152px] h-auto border border-gray-300 rounded-[7px]">
+
+                        <img src="Assets/p-1.jpg" alt="" class="w-[82px] rounded-full">
+
+                        <div class="flex flex-col text-center mt-3">
+                            <a href="" class=" pb-1 text-[16px] font-bold hover:text-[#0F6FEC]">Juddy Nguyen</a>
+                            <span class="text-[15px] text-[#676a79] leading-[16px] pb-[8px]">50 mutual
+                                connections</span>
+                        </div>
+
+                        <a href=""
+                            class="mb-2 py-1.5 w-full text-center rounded-[3px] text-[14px] font-medium bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                            Add friend
+                        </a>
+                    </div>
+
+                    <div
+                        class="flex flex-col items-center pt-[10px] px-[10px] mt-3 min-w-[152px] h-auto border border-gray-300 rounded-[7px]">
+
+                        <img src="Assets/p-2.jpg" alt=""
+                            class="w-[82px] rounded-full border-4 border-white outline-2 outline-[#0F6FEC]">
+
+                        <div class="flex flex-col text-center mt-3">
+                            <a href="" class=" pb-1 text-[16px] font-bold hover:text-[#0F6FEC]">Larry Lawson</a>
+                            <span class="text-[15px] text-[#676a79] leading-[16px] pb-[8px]">33 mutual
+                                connections</span>
+                        </div>
+
+                        <a href=""
+                            class="mb-2 py-1.5 w-full text-center rounded-[3px] text-[14px] font-medium bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                            Add friend
+                        </a>
+                    </div>
+
+                    <div
+                        class="flex flex-col items-center pt-[10px] px-[10px] mt-3 min-w-[152px] h-auto border border-gray-300 rounded-[7px]">
+
+                        <img src="Assets/p-3.jpg" alt="" class="w-[82px] rounded-full">
+
+                        <div class="flex flex-col text-center mt-3">
+                            <a href="" class=" pb-1 text-[16px] font-bold hover:text-[#0F6FEC]">Louis Crawford</a>
+                            <span class="text-[15px] text-[#676a79] leading-[16px] pb-[8px]">45 mutual
+                                connections</span>
+                        </div>
+
+                        <a href=""
+                            class="mb-2 py-1.5 w-full text-center rounded-[3px] text-[14px] font-medium bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                            Add friend
+                        </a>
+                    </div>
+
+                    <div
+                        class="flex flex-col items-center pt-[10px] px-[10px] mt-3 min-w-[152px] h-auto border border-gray-300 rounded-[7px]">
+
+                        <img src="Assets/cmt-1.jpg" alt="" class="w-[82px] rounded-full">
+
+                        <div class="flex flex-col text-center mt-3">
+                            <a href="" class=" pb-1 text-[16px] font-bold hover:text-[#0F6FEC]">Dennis Barret</a>
+                            <span class="text-[15px] text-[#676a79] leading-[16px] pb-[8px]">21 mutual
+                                connections</span>
+                        </div>
+
+                        <a href=""
+                            class="mb-2 py-1.5 w-full text-center rounded-[3px] text-[14px] font-medium bg-[#e7f0fd] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                            Add friend
+                        </a>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- voting section -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center px-[20px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/judy.jpg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">All in the mind</a>
+
+                            <a href="">
+                                <span class="text-[15px] text-[#676a79]">9 November at 23:29</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="flex px-[20px]">
+                    <span class="text-[17px] text-[#676a79]">
+                        How do you protect your business against cyber-crime?
+                    </span>
+                </div>
+
+                <div class="flex flex-col gap-2 px-[20px]">
+                    <a href="#!"
+                        class="py-2.5 w-full text-center rounded-[8px] text-[16px] font-medium border border-[#0f6fec] text-[#0f6fec]  hover:text-white hover:bg-[#0f6fec] focus:bg-blue-600 focus:text-white ">
+                        We have cybersecurity insurance coverage
+                    </a>
+
+                    <a href="#!"
+                        class="py-2.5 w-full text-center rounded-[8px] text-[16px] font-medium border border-[#0f6fec] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]  focus:bg-blue-600 focus:text-white">
+                        Our dedicated staff will protect us
+                    </a>
+
+                    <a href="#!"
+                        class="py-2.5 w-full text-center rounded-[8px] text-[16px] font-medium border border-[#0f6fec] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]  focus:bg-blue-600 focus:text-white">
+                        We give regular training for best practices
+                    </a>
+
+                    <a href="#!"
+                        class="py-2.5 w-full text-center rounded-[8px] text-[16px] font-medium border border-[#0f6fec] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]  focus:bg-blue-600 focus:text-white">
+                        Third-party vendor protection
+                    </a>
+                </div>
+
+                <div class="flex items-center px-[20px] gap-3 -mt-3">
+                    <a href="" class="text-[16px] text-[#676a79] hover:text-[#0f6fec]">
+                        263 Votes
+                    </a>
+                    <span class="text-[20px] text-[#676a79]">•</span>
+                    <a href="" class="text-[16px] text-[#676a79] hover:text-[#0f6fec]">
+                        2d left
+                    </a>
+                </div>
+
+                <div class="flex gap-4 px-[20px] justify-between items-center">
+                    <a href="">
+                        <i class="bi bi-chat-heart-fill text-red-500"></i>
+                        <span class="text-[14px] ">Louis, Billy and 126 others</span>
+                    </a>
+
+                    <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-comment"></i>
+                        <span class="text-[14px] ">Comments (12)</span>
+                    </a>
+                </div>
+
+                <hr>
+
+                <div class="flex justify-between items-center px-[70px]">
+
+                    <a href="" class="flex items-center gap-2 text-[#0F6FEC]">
+                        <i class="bi bi-heart"></i>
+                        <span class="text-[14px] ">Liked (56)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-share"></i>
+                        <span class="text-[14px] ">Share (3)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="bi bi-send-fill"></i>
+                        <span class="text-[14px] ">Send</span>
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Voting Result -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="flex justify-between items-center px-[20px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/judy.jpg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">All in the mind</a>
+
+                            <a href="">
+                                <span class="text-[15px] text-[#676a79]">9 November at 23:29</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="flex px-[20px]">
+                    <span class="text-[17px] text-[#676a79]">
+                        How do you protect your business against cyber-crime?
+                    </span>
+                </div>
+
+
+                <div
+                    class=" flex flex-col h-auto mt-2 mx-[20px] px-[20px] py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                    <div class="flex justify-between mb-5">
+                        <p class="text-[#676a79] text-[15px]">16/20 responded</p>
+                        <p class="text-[#676a79] text-[15px]">Results not visible to participants</p>
+                    </div>
+
+                    <div class="flex flex-1 flex-col gap-2 ">
+
+                        <div class="flex items-center gap-5">
+                            <p
+                                class=" w-[90%] py-1.5 px-8 rounded-[8px] text-[16px] font-medium text-[#676a79] bg-[#e7f0fd]">
+                                We have cybersecurity insurance coverage
+                            </p>
+                            <span class="text-[#676a79] text-[16px] font-medium">25%</span>
+                        </div>
+
+                        <div class="flex items-center gap-5">
+                            <p
+                                class=" w-[90%] py-1.5 px-8 rounded-[8px] text-[16px] font-medium text-[#676a79] bg-[#e7f0fd]">
+                                Our dedicated staff will protect us
+                            </p>
+                            <span class="text-[#676a79] text-[16px] font-medium">15%</span>
+                        </div>
+
+                        <div class="flex items-center gap-5">
+                            <p
+                                class=" w-[90%] py-1.5 px-8 rounded-[8px] text-[16px] font-medium text-[#676a79] bg-[#e7f0fd]">
+                                We give regular training for best practices
+                            </p>
+                            <span class="text-[#676a79] text-[16px] font-medium">10%</span>
+                        </div>
+
+                        <div class="flex items-center gap-5">
+                            <p
+                                class=" w-[90%] py-1.5 px-8 rounded-[8px] text-[16px] font-medium text-[#676a79] bg-[#e7f0fd]">
+                                Third-party vendor protection
+                            </p>
+                            <span class="text-[#676a79] text-[16px] font-medium">55%</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="flex items-center px-[20px] gap-3 -mt-3">
+                    <a href="" class="text-[16px] text-[#676a79] hover:text-[#0f6fec]">
+                        263 Votes
+                    </a>
+                    <span class="text-[20px] text-[#676a79]">•</span>
+                    <a href="" class="text-[16px] text-[#676a79] hover:text-[#0f6fec]">
+                        2d left
+                    </a>
+                </div>
+
+                <div class="flex gap-4 px-[20px] justify-between items-center">
+                    <a href="">
+                        <i class="bi bi-chat-heart-fill text-red-500"></i>
+                        <span class="text-[14px] ">Louis, Billy and 126 others</span>
+                    </a>
+
+                    <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-comment"></i>
+                        <span class="text-[14px] ">Comments (12)</span>
+                    </a>
+                </div>
+
+                <hr>
+
+                <div class="flex justify-between items-center px-[70px]">
+
+                    <a href="" class="flex items-center gap-2 text-[#0F6FEC]">
+                        <i class="bi bi-heart"></i>
+                        <span class="text-[14px] ">Liked (56)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-share"></i>
+                        <span class="text-[14px] ">Share (3)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="bi bi-send-fill"></i>
+                        <span class="text-[14px] ">Send</span>
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Webestica -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+                <div class="flex justify-between items-center px-[20px]">
+                    <div class="flex items-center gap-2">
+                        <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                            <a href="">
+                                <img src="Assets/w-logo.svg" alt="" class="w-full h-full object-cover ">
+                            </a>
+                        </div>
+
+
+                        <div class="flex flex-col">
+                            <a href="" class="text-[16px] font-bold hover:text-blue-500">All in the mind</a>
+
+                            <a href="">
+                                <span class="text-[15px] text-[#676a79]">9 November at 23:29</span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="flex ">
+                        <a href="" class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg">
+                            <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="flex px-[20px]">
+                    <span class="text-[17px] text-[#676a79]">
+                        The next-generation blog, news, and magazine theme for you to start sharing your content today
+                        with beautiful
+                        aesthetics! This minimal & clean Bootstrap 5 based theme is ideal for all types of sites that
+                        aim to provide users with
+                        content. <a href="" class="text-blue-500">#bootstrap #webestica #getbootstrap #bootstrap5</a>
+                    </span>
+                </div>
+
+                <a href="">
+                    <img src="Assets/w-poster.jpg" alt="">
+                </a>
+
+                <div class="flex flex-col bg-[#EEF0F2] py-[20px] px-[17px] -mt-5 cursor-pointer group">
+
+                    <a href=""
+                        class=" text-blue-500 text-sm group-hover:text-blue-800">https://blogzine.webestica.com</a>
+                    <h6 class="font-medium mt-1">Blogzine - Blog and Magazine Bootstrap 5 Theme</h6>
+                    <p class="text-sm text-[#676a79] -mt-1">Bootstrap based News, Magazine and Blog Theme</p>
+                </div>
+
+                <div class="flex justify-between items-center px-[30px]">
+
+                    <a href="" class="flex items-center gap-2 text-[#0F6FEC]">
+                        <i class="bi bi-heart"></i>
+                        <span class="text-[14px] ">Liked (56)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-comment"></i>
+                        <span class="text-[14px] ">Comments (12)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="fa-solid fa-share"></i>
+                        <span class="text-[14px] ">Share (3)</span>
+                    </a>
+
+                    <a href="" class="flex items-center gap-2 text-[#676a79] hover:text-[#0F6FEC]">
+                        <i class="bi bi-send-fill"></i>
+                        <span class="text-[14px] ">Send</span>
+                    </a>
+                </div>
+
+            </section>
+
+            <!-- Suggested stories -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] px-[20px] ">
+
+                <span class="text-[17px] font-bold">Suggested stories</span>
+
+                <div class="flex gap-3 overflow-x-scroll scrollbar-hide">
+
+                    <div
+                        class="bg-[url('Assets/s-1.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Judy Nguyen</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-2.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Billy Vasquez</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-3.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Amanda Reed</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-4.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Lori Stevens</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-5.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Samuel Bishop</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-6.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Joan Wallace</span>
+                    </div>
+
+                    <div
+                        class="bg-[url('Assets/s-7.jpg')] bg-cover flex items-end justify-center min-w-[120px] min-h-[150px] rounded-[5px]">
+                        <span class="text-white text-[14px] font-medium mb-2">Carolyn Ortiz</span>
+                    </div>
+
+                </div>
+
+
+            </section>
+
+            <!-- Last Section -->
+            <section class=" flex flex-col gap-5 h-auto mt-5 py-[20px] bg-white border border-gray-300 rounded-[7px]">
+
+                <div class="px-[20px] flex flex-col gap-5 ">
+
+                    <div class="flex justify-between items-center">
+                        <div class="flex items-center gap-2">
+                            <div
+                                class="w-[45px] h-[45px] rounded-[50%] overflow-hidden border-4 border-white outline-2 outline-blue-500">
+                                <a href="">
+                                    <img src="Assets/cmt-1.jpg" alt="" class="w-full h-full object-cover ">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <div class="flex items-center gap-2">
+                                    <a href="" class="text-[16px] font-bold hover:text-blue-500">Joan Wallace</a>
+                                    <span class="text-[14px] text-[#676a79]"> • 1day</span>
+                                </div>
+                                <span class="text-[14px] text-[#676a79]">12 January at 12:00</span>
+                            </div>
+                        </div>
+
+                        <div class="flex ">
+                            <a href=""
+                                class="flex items-center gap-1 hover:bg-[#EEF0F2] py-[3px] px-[6px] rounded-lg hover:text-blue-500">
+                                <span class="min-w-[15px] "><i class="fa-solid fa-ellipsis"></i></span>
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div>
+                        <span class="text-[16px] text-[#676a79]">
+                            Comfort reached gay perhaps chamber his <a href="" class="text-blue-500">#internship #hiring
+                                #apply</a>
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="">
+                    <video controls muted autoplay playsinline src="Assets/video.webm" class=""></video>
+                </div>
+
+
+                <div class="px-[20px] flex flex-col gap-5">
+
+                    <div class="flex justify-between items-center">
+
+                        <div class="flex gap-4">
+                            <a href="" class="text-[#0F6FEC]">
+                                <i class="fa-solid fa-thumbs-up"></i>
+                                <span class="text-[14px] ">Liked (56)</span>
+                            </a>
+
+                            <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                                <i class="fa-solid fa-comment"></i>
+                                <span class="text-[14px] ">Comments (12)</span>
+                            </a>
+                        </div>
+
+                        <a href="" class="text-[#676a79] hover:text-[#0F6FEC]">
+                            <i class="fa-solid fa-share"></i>
+                            <span class="text-[14px] ">Share (3)</span>
+                        </a>
+                    </div>
+
+                    <div class="flex items-center gap-3">
+
+                        <a href="">
+                            <img src="Assets/cmt-1.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                        </a>
+
+                        <div class="flex flex-1 justify-between gap-3">
+
+                            <div class="flex flex-1 bg-[#EEF0F2] rounded-[5px] border border-gray-300">
+                                <input type="text" placeholder="Add a Comment..." class="py-1.5 px-4 outline-0">
+                            </div>
+
+                            <div class="flex">
+                                <a href=""
+                                    class=" py-1.5 px-4 rounded-[5px] text-[15px] font-medium bg-[#0f6fec] text-white hover:text-white hover:bg-[#0D5EC9]">
+                                    Post
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex flex-col">
+                        <div class="flex items-start gap-3">
+
+                            <a href="">
+                                <img src="Assets/cmt-2.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                            </a>
+
+                            <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] rounded-tl-none border border-gray-300">
+
+                                <div class="flex justify-between items-center mb-2">
+                                    <a href="" class="hover:text-blue-500">
+                                        <p class="font-semibold">Frances Guerrero</p>
+                                    </a>
+                                    <span class="text-[14px] text-[#676A78]">5hr</span>
+                                </div>
+
+                                <span class="text-[14px] text-[#676a79]">
+                                    Preference any astonished unreserved Mrs.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="px-13 mt-3">
+                            <div class="flex gap-4">
+                                <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                    <span class="text-[14px] hover:text-[#0F6FEC]">Like (3)</span>
+                                </a>
+
+                                <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                    <span class="text-[20px]">•</span>
+                                    <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                                </a>
+
+                                <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                    <span class="text-[20px]">•</span>
+                                    <span class="text-[14px] hover:text-[#0F6FEC]">View 5 replies</span>
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="flex flex-col ml-14">
+                        <div class="flex items-start gap-3">
+
+                            <a href="">
+                                <img src="Assets/cmt-3.jpg" alt="" class="w-[38px] rounded-full bg-cover">
+                            </a>
+
+                            <div class="py-3 px-2.5 bg-[#EEF0F2] rounded-[5px] w-full border border-gray-300">
+
+                                <div class="flex justify-between items-center mb-2">
+                                    <a href="" class="hover:text-blue-500">
+                                        <p class="font-semibold">Lori Stevens</p>
+                                    </a>
+                                    <span class="text-[14px] text-[#676A78]">2hr</span>
+                                </div>
+
+                                <span class="text-[14px] text-[#676a79]">
+                                    See resolved goodness felicity shy civility domestic had but Drawings offended yet
+                                    answered Jennings perceive.
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="px-13 mt-3">
+                            <div class="flex gap-4">
+                                <a href="" class="flex items-center gap-2 text-[#676a79]">
+                                    <span class="text-[14px] hover:text-[#0F6FEC]">Like (5)</span>
+                                </a>
+
+                                <a href="" class="flex items-center gap-2 text-[#676a79] ">
+                                    <span class="text-[20px]">•</span>
+                                    <span class="text-[14px] hover:text-[#0F6FEC]">Reply</span>
+                                </a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div>
+                        <a href="" class="flex gap-1 ">
+                            <span class="min-w-[15px] text-[#A1A1A8]"><i class="fa-solid fa-ellipsis"></i></span>
+                            <span class="text-[15px] ">Load more comments</span>
+                        </a>
+                    </div>
+                </div>
+
+            </section>
+
+            <a href=""
+                class="my-5 py-2.5 w-full text-center rounded-lg text-[16px] font-medium bg-[#d9e4f5] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                Load More
+            </a>
+
+        </section>
+
+
+        <!-- Left Side Section -->
+
+        <section class="flex flex-1 w-full flex-col gap-5">
+
+            <section class="h-[450px] px-[20px] py-[20px] bg-white border border-gray-300 rounded-[7px]">
+                <h2 class="text-[19px] font-bold">Who to follow</h2>
+
+                <div>
+                    <div class="flex justify-between items-center mt-5">
+
+                        <div class="flex items-center gap-2">
+                            <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                                <a href="">
+                                    <img src="Assets/judy.jpg" alt="" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <a href="" class="text-[15px] font-bold">Juddy Nguyen</a>
+                                <span class="text-[14px] text-[#676a79]">News Anchor</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-center items-center w-[35px] h-[35px] rounded-[50%] bg-[#e7f0fd] hover:bg-[#0F6FEC] text-[#0F6FEC] hover:text-white">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
+                                class="size-5">
+                                <path
+                                    d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <div class="flex items-center gap-2">
+                            <div
+                                class="w-[45px] h-[45px] rounded-[50%] overflow-hidden border-4 border-white outline-2 outline-blue-500">
+                                <a href="">
+                                    <img src="Assets/ambada.jpg" alt="" class="w-full h-full object-cover ">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <a href="" class="text-[15px] font-bold">Amanda Reed</a>
+                                <span class="text-[14px] text-[#676a79]">Web Developer</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-center items-center w-[35px] h-[35px] rounded-[50%] bg-[#e7f0fd] hover:bg-[#0F6FEC] text-[#0F6FEC] hover:text-white">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
+                                class="size-5">
+                                <path
+                                    d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <div class="flex items-center gap-2">
+                            <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden ">
+                                <a href="">
+                                    <img src="Assets/billy.jpg" alt="" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <a href="" class="text-[15px] font-bold">Billy Vasquez</a>
+                                <span class="text-[14px] text-[#676a79]">News Anchor</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-center items-center w-[35px] h-[35px] rounded-[50%] text-white bg-[#0F6FEC] hover:bg-[#0D5EC9]">
+
+                            <span class="w-[3px] flex justify-center items-center"><i
+                                    class="fa-solid fa-user-check"></i></span>
+
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <div class="flex items-center gap-2">
+                            <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                                <a href="">
+                                    <img src="Assets/lori.jpg" alt="" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <a href="" class="text-[15px] font-bold">Lori Ferguson</a>
+                                <span class="text-[14px] text-[#676a79]">Web Developer at ...</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-center items-center w-[35px] h-[35px] rounded-[50%] bg-[#e7f0fd] hover:bg-[#0F6FEC] text-[#0F6FEC] hover:text-white">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
+                                class="size-5">
+                                <path
+                                    d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+
+                    <div class="flex justify-between items-center mt-5">
+
+                        <div class="flex items-center gap-2">
+                            <div class="w-[45px] h-[45px] rounded-[50%] overflow-hidden">
+                                <a href="">
+                                    <img src="Assets/Carloyn.jpg" alt="" class="w-full h-full object-cover">
+                                </a>
+                            </div>
+
+                            <div class="flex flex-col">
+                                <a href="" class="text-[15px] font-bold">Carolyn Ortizen</a>
+                                <span class="text-[14px] text-[#676a79]">News Anchor</span>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex justify-center items-center w-[35px] h-[35px] rounded-[50%] bg-[#e7f0fd] hover:bg-[#0F6FEC] text-[#0F6FEC] hover:text-white">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
+                                class="size-5">
+                                <path
+                                    d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z" />
+                            </svg>
+
+                        </div>
+                    </div>
+
+                    <a href=""
+                        class="flex justify-center my-4 py-2 rounded-sm text-[12px] font-medium bg-[#E7F0FD] text-[#0f6fec] hover:text-white hover:bg-[#0f6fec]">
+                        View Profile
+                    </a>
+                </div>
+            </section>
+
+            <section class=" h-[450px] px-[20px] py-[15px] bg-white border border-gray-300 rounded-[7px]">
+                <h2 class="text-[19px] font-bold">Today’s news</h2>
+
+                <div class="mt-5 flex flex-col gap-5">
+                    <div>
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <p class="font-bold">Ten questions you should answer truthfully</p>
+                        </a>
+                        <span class="text-[14px] text-[#676a79]">2hr</span>
+                    </div>
+
+                    <div>
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <p class="font-bold">Five unbelievable facts about money</p>
+                        </a>
+                        <span class="text-[14px] text-[#676a79]">3hr</span>
+                    </div>
+
+                    <div>
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <p class="font-bold">Best Pinterest Boards for learning about business</p>
+                        </a>
+                        <span class="text-[14px] text-[#676a79]">4hr</span>
+                    </div>
+
+                    <div>
+                        <a href="" class="flex items-center gap-1.5 hover:text-blue-500">
+                            <p class="font-bold">Skills that you can learn from business</p>
+                        </a>
+                        <span class="text-[14px] text-[#676a79]">6hr</span>
+                    </div>
+                </div>
+
+                <a href="" class="mt-5 text-[15px] font-medium ">
+                    ... View all latest news
+                </a>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- Buy Template Button-->
+    <div class="flex flex-col items-center top-[85%] left-[90%] fixed ">
+
+        <i class="bi bi-chat-left-text-fill text-white bg-[#0f6fec] py-3 px-3.5 rounded-md "></i>
+
+        <a href=""
+            class="flex gap-1 mt-2 py-[6px] px-[12px] text-[13px] hover:bg-[#de162f] bg-red-500 rounded-md text-white font-medium">
+            <i class="bi bi-cart-fill"></i>
+            Buy Template
+        </a>
+
+    </div>
+
+</body>
+
+</html>
